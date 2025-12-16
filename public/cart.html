@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Tech Gadgets Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>🛒 Your Shopping Cart</h1>
+        <a href="index.html" class="cart-btn">Back to Shop</a>
+    </div>
+</header>
+
+<div id="cart-items" class="cart-container"></div>
+
+<div id="total-price" class="total-container"></div>
+
+<div class="checkout-actions">
+    <a href="index.html" class="continue-shopping-btn">Continue Shopping</a>
+    <button id="checkout-btn" onclick="proceedToCheckout()" class="checkout-btn">Proceed to Checkout</button>
+</div>
+
+<script src="cart.js"></script>
+</body>
+</html>

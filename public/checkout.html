@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Tech Gadgets Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>🛍️ Tech Gadgets Store</h1>
+        <a href="index.html" class="cart-btn">Back to Shop</a>
+    </div>
+</header>
+
+<div class="checkout-container">
+    <div class="checkout-content">
+        <div class="checkout-form-section">
+            <h2>Shipping Information</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Delivery Address *</label>
+                    <textarea id="address" name="address" rows="3" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="state">State *</label>
+                        <input type="text" id="state" name="state" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pincode">PIN Code *</label>
+                        <input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="payment">Payment Method *</label>
+                    <select id="payment" name="payment" required>
+                        <option value="cod" selected>Cash on Delivery</option>
+                    </select>
+                    <div class="payment-method-info">
+                        <strong>💰 Cash on Delivery:</strong> Pay when you receive your order.
+                    </div>
+                </div>
+                
+                <button type="submit" class="place-order-btn" id="submit-btn">Place Order</button>
+            </form>
+        </div>
+        
+        <div class="order-summary-section">
+            <h2>Order Summary</h2>
+            <div id="order-items"></div>
+            <div id="order-total"></div>
+        </div>
+    </div>
+</div>
+
+<div id="order-success-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="success-icon">✓</div>
+        <h2>Order Placed Successfully!</h2>
+        <p id="order-id-message"></p>
+        <p>Thank you for your purchase. You will receive a confirmation email shortly.</p>
+        <a href="index.html" class="back-to-shop-btn">Continue Shopping</a>
+    </div>
+</div>
+
+<script src="checkout.js"></script>
+</body>
+</html>
+
